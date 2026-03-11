@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FINDING PATH</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="home">
+
+  <!-- ENTER SCREEN -->
+  <div id="enter-screen">
+    <h1>JOIN THE WORLD</h1>
+    <p>A place where stories, pain, dreams and hope meet.</p>
+    <button id="enter-btn">ENTER</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">FINDING PATH</div>
+    <ul>
+      <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="#explore"><i class="fa-solid fa-compass"></i> Explore</a></li>
+      <li><a href="#blog"><i class="fa-solid fa-pen"></i> Blog</a></li>
+      <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="text">
+      <h1>THE WORK<br>OF THE LIFE<br>MATTERS TO US.</h1>
+      <p>Sometimes the world feels silent… but every life carries a story worth hearing.</p>
+      <button class="btn" onclick="scrollToExplore()">Explore</button>
+    </div>
+    <div class="scene">
+      <div class="ring"></div>
+    </div>
+  </section>
+
+  <!-- EXPLORE SECTION -->
+  <section id="explore" class="explore">
+    <h2>Explore the World</h2>
+    <p>Inside every person lives a dream, a pain, a silent battle that nobody sees. Here you begin the journey to discover who you really are.</p>
+
+    <div class="explore-container">
+      <div class="explore-box">
+        <i class="fa-solid fa-compass"></i>
+        <h3>Discover Yourself</h3>
+        <p>Find the things that truly matter to your heart. The path of life starts with understanding yourself.</p>
+      </div>
+      <div class="explore-box">
+        <i class="fa-solid fa-heart"></i>
+        <h3>Feel the Journey</h3>
+        <p>Every moment of life carries emotion. Pain, love, dreams and hope shape who we become.</p>
+      </div>
+      <div class="explore-box">
+        <i class="fa-solid fa-lightbulb"></i>
+        <h3>Awaken Your Mind</h3>
+        <p>Sometimes the answers we search outside already exist inside our hearts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG SECTION -->
+  <section id="blog" class="blog">
+    <h2>Stories From the Path</h2>
+    <p class="blog-intro">Every person carries a story. Some stories are about victory, some about pain, but all of them matter.</p>
+
+    <div class="blog-container">
+      <div class="blog-card"><h3>Journey</h3><p>Every path begins with a single step. The moment you decide to move forward, life begins to change.</p></div>
+      <div class="blog-card"><h3>Sacrifice</h3><p>Growth demands courage. Sometimes we must let go of what we love to become who we are meant to be.</p></div>
+      <div class="blog-card"><h3>Realization</h3><p>There comes a moment when everything suddenly becomes clear. That moment changes everything.</p></div>
+      <div class="blog-card"><h3>Loneliness</h3><p>Many people walk through life feeling alone, but the truth is we all share the same struggles.</p></div>
+      <div class="blog-card"><h3>Hope</h3><p>Even in darkness, hope is the quiet light that refuses to disappear.</p></div>
+      <div class="blog-card"><h3>Purpose</h3><p>Life becomes meaningful when we find something greater than ourselves to live for.</p></div>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div id="blog-comments" class="blog-comments">
+      <h3>Share Your Experience</h3>
+      <div class="comment-form">
+        <input type="text" id="comment-name" placeholder="Your Name">
+        <textarea id="comment-input" placeholder="Write your experience here..."></textarea>
+        <button id="submit-comment">Post Comment</button>
+      </div>
+      <div class="comment-list" id="comment-list"></div>
+    </div>
+  </section>
+
+<!-- QUOTE SECTION -->
+
+<section class="quote">
+
+<h2>
+"Sometimes the longest journey in life  
+is the journey from your mind to your heart."
+</h2>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about" class="about">
+
+<h2>About Us</h2>
+
+<p>
+KEOO Enterprises was created with one simple idea —
+to remind people that their story matters.
+</p>
+
+<p>
+In a world where many voices are lost in silence,
+we want to create a place where people can speak,
+share, and realize they are not alone in their struggles.
+</p>
+
+<p>
+Life is not only about success.
+It is about understanding pain, learning from it,
+and helping others walk through their darkness.
+</p>
+
+</section>
+
+
+<!-- MISSION -->
+
+<section class="mission">
+
+<h2>Our Mission</h2>
+
+<div class="mission-container">
+
+<div class="mission-box">
+<i class="fa-solid fa-book-open"></i>
+<h3>Share Stories</h3>
+<p>
+Stories connect people across the world.
+They remind us that human emotions are universal.
+</p>
+</div>
+
+<div class="mission-box">
+<i class="fa-solid fa-people-group"></i>
+<h3>Create Connection</h3>
+<p>
+No one should feel alone in their journey.
+We build a place where voices can be heard.
+</p>
+</div>
+
+<div class="mission-box">
+<i class="fa-solid fa-star"></i>
+<h3>Inspire Hope</h3>
+<p>
+Even the darkest night eventually meets the sunrise.
+Hope is the strongest force in life.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>© 2026 FINDING PATH</p>
+<p>Every path begins with a choice.</p>
+
+</footer>
+
+
+  <!-- Admin Button -->
+<button id="admin-btn" class="admin-btn">Admin</button>
+
+<!-- Admin ID Modal -->
+<div id="admin-modal" class="admin-modal">
+  <div class="admin-modal-content">
+    <h2>✨ Admin Access ✨</h2>
+    <p>Enter your Admin ID to enable delete permission:</p>
+    <input type="text" id="admin-id-input" placeholder="Enter Admin ID">
+    <button id="admin-id-submit">Confirm</button>
+  </div>
+</div>
+
+
+ <audio id="bg-music" loop>
+    <source src="music.webm" type="audio/webm">
+  </audio>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
